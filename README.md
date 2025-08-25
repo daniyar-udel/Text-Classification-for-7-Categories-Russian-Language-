@@ -50,6 +50,3 @@ This confirms the suitability of transformer-based architectures for small, doma
 - Reduces manual work for operators.  
 - Improves efficiency of customer support and fraud detection.  
 - Provides a foundation for scalable NLP-driven customer analytics in the financial sector.  
-
-   ```bash
-   pip install pandas numpy torch scikit-learn transformers tqdm
